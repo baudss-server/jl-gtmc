@@ -1,0 +1,53 @@
+/* ===== PARTNERSHIPS SECTION STYLING ===== */
+#partnerships {
+    padding: 80px 5%;
+    border-bottom: 2px solid #222;
+}
+
+#partnerships h2 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#partnerships .carousel-container {
+    overflow: hidden;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+#partnerships .carousel-track {
+    display: flex;
+    animation: scroll-left 40s linear infinite;
+    gap: 40px;
+}
+
+#partnerships .carousel-item {
+    flex-shrink: 0;
+    width: 150px;
+    height: 80px;
+    background-color: transparent;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#partnerships .carousel-item img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: brightness(0.7);
+    transition: filter 0.3s ease;
+}
+
+#partnerships .carousel-item:hover img {
+    filter: brightness(1);
+}
+
+@media (max-width: 768px) {
+    #partnerships .carousel-item {
+        width: 100px;
+        height: 60px;
+    }
+}
